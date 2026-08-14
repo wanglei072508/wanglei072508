@@ -1,0 +1,35 @@
+<svg viewBox="0 0 880 240" width="880" height="240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile banner">
+  <style>
+    @keyframes flow1{to{stroke-dashoffset:-160}}@keyframes flow2{to{stroke-dashoffset:-128}}@keyframes flow3{to{stroke-dashoffset:-192}}@keyframes flowM{to{stroke-dashoffset:-240}}
+    @keyframes rot1{0%,2%{opacity:0}4%,32%{opacity:1}38%,100%{opacity:0}}@keyframes rot2{0%,36%{opacity:0}40%,70%{opacity:1}76%,100%{opacity:0}}@keyframes rot3{0%,72%{opacity:0}76%,97%{opacity:1}100%{opacity:0}}
+    @keyframes pulseK{0%,100%{transform:scale(1);opacity:.6}50%{transform:scale(1.4);opacity:0}}
+    .w1{stroke-dasharray:7 9;animation:flow1 8s linear infinite}.w2{stroke-dasharray:5 11;animation:flow2 10s linear infinite}.w3{stroke-dasharray:9 7;animation:flow3 6s linear infinite}.wM{stroke-dasharray:14 10;animation:flowM 12s linear infinite}
+    .r1{animation:rot1 10.5s infinite}.r2{animation:rot2 10.5s infinite}.r3{animation:rot3 10.5s infinite}
+    .pulse{transform-box:fill-box;transform-origin:center;animation:pulseK 3s ease-in-out infinite}
+  </style>
+  <defs>
+    <linearGradient id="bannerBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22314B"/>
+      <stop offset="1" stop-color="#1B273C"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="240" fill="url(#bannerBg)"/>
+  <rect x="60" y="38" width="110" height="2" fill="#D98E32"/>
+  <rect x="178" y="38" width="642" height="1" fill="#39496A"/>
+  <text x="60" y="74" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="4" fill="#C9B08C">RESEARCHER &middot; ENGINEER &middot; BUILDER</text>
+  <text x="60" y="116" font-family="Georgia,'Times New Roman',serif" font-size="42" font-weight="700" fill="#F5F1E6">Hi, I'm Your Name</text>
+  <text x="60" y="144" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="16" fill="#C9C4B4">多传感器融合 · 让机器理解世界</text>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="17" fill="#E8E0CE">
+    <text class="r1" x="60" y="182" text-anchor="start">&gt; Multi-Sensor Fusion &middot; Sensor Fusion</text>
+    <text class="r2" x="60" y="182" text-anchor="start">&gt; AI x Perception x Robotics</text>
+    <text class="r3" x="60" y="182" text-anchor="start">&gt; Papers &middot; Open Source &middot; Real Impact</text>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path class="w1" d="M60 196 Q180 214 300 198 T540 200 T700 210" stroke="#F5F1E6" stroke-width="2" opacity=".85"/>
+    <path class="w2" d="M60 224 Q180 206 300 222 T540 220 T700 210" stroke="#C9B08C" stroke-width="2" opacity=".7"/>
+    <path class="w3" d="M60 210 Q180 226 300 208 T540 208 T700 210" stroke="#D98E32" stroke-width="2" opacity=".8"/>
+    <path class="wM" d="M700 210 Q780 205 840 203" stroke="#D98E32" stroke-width="2.5"/>
+  </g>
+  <circle cx="700" cy="210" r="4.5" fill="#D98E32"/>
+  <circle class="pulse" cx="700" cy="210" r="8" fill="none" stroke="#D98E32" stroke-width="1"/>
+</svg>
