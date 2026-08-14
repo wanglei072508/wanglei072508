@@ -48,10 +48,12 @@ Multi-Sensor Fusion · Making Machines Understand the World
 ## Contact
 
 <p align="center">  
-  ✉️ <a href="mailto:wanglei76@mail2.sysu.edu.cn">Email</a> \&nbsp;·\&nbsp; <a href="https://github.com/wanglei072508">GitHub</a> \&nbsp;·\&nbsp; <a href="https://www.linkedin.com/">LinkedIn</a> \&nbsp;·\&nbsp; <a href="https://www.zhihu.com/">Zhihu</a>  
+  ✉️ <a href="mailto:your.email@example.com">your.email@example.com</a> \&nbsp;·\&nbsp; <a href="https://github.com/YOUR_USERNAME">GitHub</a> \&nbsp;·\&nbsp; <a href="https://www.linkedin.com/">LinkedIn</a> \&nbsp;·\&nbsp; <a href="https://www.zhihu.com/">Zhihu</a>  
 </p>
 
 <hr/>
 
 <p align="center">  
-  <em>Open to collaboration — anything in sensor fusion, SLAM, and int
+  <em>Open to collaboration — anything in sensor fusion, SLAM, and intelligent systems.</em>  
+</p>
+
