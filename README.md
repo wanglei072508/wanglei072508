@@ -48,7 +48,7 @@ Multi-Sensor Fusion · Making Machines Understand the World
 ## Contact
 
 <p align="center">  
-  ✉️ <a href="mailto:wanglei76@mail2.sysu.edu.cn">your.email@example.com</a> \&nbsp;·\&nbsp; <a href="https://github.com/YOUR_USERNAME">GitHub</a> \&nbsp;·\&nbsp; <a href="https://www.linkedin.com/">LinkedIn</a> \&nbsp;·\&nbsp; <a href="https://www.zhihu.com/">Zhihu</a>  
+  ✉️ <a href="mailto:wanglei76@mail2.sysu.edu.cn">wanglei76@mail2.sysu.edu.cn</a> \&nbsp;·\&nbsp; <a href="https://github.com/YOUR_USERNAME">GitHub</a> \&nbsp;·\&nbsp; <a href="https://www.linkedin.com/">LinkedIn</a> \&nbsp;·\&nbsp; <a href="https://www.zhihu.com/">Zhihu</a>  
 </p>
 
 <hr/>
