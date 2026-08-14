@@ -12,12 +12,12 @@
 ## 研究动态
 
 <p align="center">  
-  <img alt="GitHub 统计：提交数、Star 数等（由 github-readme-stats 提供）" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&bg_color=F7F4EC\&title_color=2B4A6F\&text_color=2F3A45\&icon_color=C07A2D\&hide_border=true\&include_all_commits=true\&count_private=true" width="49%"/>  
-  <img alt="连续贡献统计（由 github-readme-streak-stats 提供）" src="https://github-readme-streak-stats.demolab.com/?user=YOUR_USERNAME\&background=F7F4EC\&ring=2B4A6F\&fire=C07A2D\&currStreakNum=2F3A45\&sideNums=2F3A45\&currStreakLabel=2B4A6F\&sideLabels=2B4A6F\&dates=8A8577\&hide_border=true\&stroke=transparent" width="49%"/>  
+  <img alt="GitHub 统计：提交数、Star 数等（由 github-readme-stats 提供）" src="https://github-readme-stats.vercel.app/api?username=wanglei072508\&show_icons=true\&bg_color=F7F4EC\&title_color=2B4A6F\&text_color=2F3A45\&icon_color=C07A2D\&hide_border=true\&include_all_commits=true\&count_private=true" width="49%"/>  
+  <img alt="连续贡献统计（由 github-readme-streak-stats 提供）" src="https://github-readme-streak-stats.demolab.com/?user=wanglei072508\&background=F7F4EC\&ring=2B4A6F\&fire=C07A2D\&currStreakNum=2F3A45\&sideNums=2F3A45\&currStreakLabel=2B4A6F\&sideLabels=2B4A6F\&dates=8A8577\&hide_border=true\&stroke=transparent" width="49%"/>  
 </p>
 
 <p align="center">  
-  <img alt="常用语言占比（由 github-readme-stats 提供）" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=donut\&bg_color=F7F4EC\&title_color=2B4A6F\&text_color=2F3A45\&hide_border=true" width="34%"/>  
+  <img alt="常用语言占比（由 github-readme-stats 提供）" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wanglei072508\&layout=donut\&bg_color=F7F4EC\&title_color=2B4A6F\&text_color=2F3A45\&hide_border=true" width="34%"/>  
 </p>
 
 ## 技术栈
@@ -32,19 +32,19 @@
 
 | 项目                                                                              | 一句话说明        | 语言       |
 | :------------------------------------------------------------------------------ | :----------- | :------- |
-| [fusion-benchmark](https://github.com/YOUR_USERNAME/fusion-benchmark)           | 多传感器融合评测框架   | Python   |
-| [lidar-camera-calib](https://github.com/YOUR_USERNAME/lidar-camera-calib)       | 激光雷达-相机标定工具集 | C++      |
-| [awesome-sensor-fusion](https://github.com/YOUR_USERNAME/awesome-sensor-fusion) | 融合方向论文与代码清单  | Markdown |
-| [slam-notebook](https://github.com/YOUR_USERNAME/slam-notebook)                 | SLAM 学习笔记与实验 | Python   |
+| [fusion-benchmark](https://github.com/wanglei072508/fusion-benchmark)           | 多传感器融合评测框架   | Python   |
+| [lidar-camera-calib](https://github.com/wanglei072508/lidar-camera-calib)       | 激光雷达-相机标定工具集 | C++      |
+| [awesome-sensor-fusion](https://github.com/wanglei072508/awesome-sensor-fusion) | 融合方向论文与代码清单  | Markdown |
+| [slam-notebook](https://github.com/wanglei072508/slam-notebook)                 | SLAM 学习笔记与实验 | Python   |
 
 ## 联系我
 
 <p align="center">  
   <a href="mailto:your@email.com"><img alt="Email" src="https://shields.cdn.bcebos.com/badge/Email-C07A2D?style=flat-square\&logo=gmail\&logoColor=white"/></a>  
-  <a href="https://github.com/YOUR_USERNAME"><img alt="GitHub" src="https://shields.cdn.bcebos.com/badge/GitHub-2B4A6F?style=flat-square\&logo=github\&logoColor=white"/></a>  
+  <a href="https://github.com/wanglei072508"><img alt="GitHub" src="https://shields.cdn.bcebos.com/badge/GitHub-2B4A6F?style=flat-square\&logo=github\&logoColor=white"/></a>  
   <a href="https://www.linkedin.com/"><img alt="LinkedIn" src="https://shields.cdn.bcebos.com/badge/LinkedIn-2B4A6F?style=flat-square\&logo=linkedin\&logoColor=white"/></a>  
   <a href="https://www.zhihu.com/"><img alt="知乎" src="https://shields.cdn.bcebos.com/badge/知乎-2B4A6F?style=flat-square\&logo=zhihu\&logoColor=white"/></a>  
-  <img alt="访问计数" src="https://visitor-badge.laobi.icu/badge?page_id=github.YOUR_USERNAME\&left_color=8A8577\&right_color=C07A2D"/>  
+  <img alt="访问计数" src="https://visitor-badge.laobi.icu/badge?page_id=github.wanglei072508\&left_color=8A8577\&right_color=C07A2D"/>  
 </p>
 
 <hr/>
