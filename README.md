@@ -24,7 +24,7 @@ Multi-Sensor Fusion · Making Machines Understand the World
 ## Activity
 
 <p align="center">  
-  Continuously shipping open-source & papers — <a href="https://github.com/wanglei072508">visit my GitHub</a>  
+  Continuously shipping open-source & papers — <a href="https://github.com/wanglei666-go">visit my GitHub</a>  
 </p>
 
 <p align="center">  
